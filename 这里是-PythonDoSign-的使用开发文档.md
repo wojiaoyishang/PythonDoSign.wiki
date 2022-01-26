@@ -126,9 +126,9 @@ PLUGIN_AUTHOR = "作者名字"
 
 这里需要说明一下 NotNext 的作用，如果 NotNext没有提供或者提供 False，将会执行 项目目录/Module 中的 taskReturnProcessor.py文件 中的 main() 函数。这个是默认任务结束后的数据处理方法。
 
-**后续又添加了一个必要参数 TaskInfo 用于后续更方便获取任务名称**
-
 若您想要自定义单个插件结束任务后执行自己的代码，不想执行默认代码请传入 True 。
+
+**后续又添加了一个必要参数 TaskInfo 用于后续更方便获取任务名称**
 
 您会Python，所以您可以在此插件模板中随意修改。
 
